@@ -1,0 +1,14 @@
+name: Cask CI
+
+on:
+  pull_request:
+    paths:
+      - 'Casks/**'
+
+permissions: {}
+
+jobs:
+  casks:
+    permissions:
+      contents: read
+    uses: meigma/release/.github/workflows/homebrew-tap-ci.yml@0dee66ff6c4cc7e28d7bb65e97a37d701e0eff4a
